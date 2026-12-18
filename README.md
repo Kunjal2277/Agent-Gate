@@ -24,6 +24,9 @@ Open `http://127.0.0.1:8001/` in your browser.
 ```bash
 python test_attack.py
 ```
+How to actually start it step by step breakdown
+
+To run AgentGate locally, download and extract the repository ZIP (or run git clone [https://github.com/Kunjal2277/Agent-Gate.git](https://github.com/Kunjal2277/Agent-Gate.git) and cd Agent-Gate), install the dependencies with pip install -r requirements.txt, and start the backend server using uvicorn firewall_server:app --reload --port 8001 so the API is live at [http://127.0.0.1:8001](http://127.0.0.1:8001). Once the server is running, open index.html in your browser to inspect requests, policy decisions, and risk scores interactively, and run python test_attack.py in a second terminal window to execute the attack verification harness.
 
 ## Project Layout
 
